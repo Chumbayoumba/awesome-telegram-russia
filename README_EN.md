@@ -104,6 +104,7 @@
 | [telegram-bot-template](https://github.com/donbarbos/telegram-bot-template) | Python, Aiogram, Docker | Production-ready template |
 | [aiogram-starter-kit](https://github.com/Chumbayoumba/aiogram-starter-kit) | Python, Aiogram 3 | Minimal starter |
 | [tg-mini-app-template](https://github.com/Chumbayoumba/tg-mini-app-template) | React, TON Connect | TWA template |
+| [monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota) | Python, Aiogram 3 | Bot monetization: force subscribe and Reply Ads, tests |
 
 ---
 
