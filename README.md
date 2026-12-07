@@ -171,7 +171,7 @@
 
 ## 🔓 Доступ к Telegram при блокировках
 
-- [WEB-прокси для Telegram](https://webproxy.stream/) — бесплатный прокси нового типа для ПК, Android и iPhone: трафик идёт через обычный HTTPS. Сервер `webproxy.stream`, секрет `9fc8d7d1aeee614bd5fa3b760da44dd3`.
+- [WEB-прокси для Telegram](https://fern76.kalbas.com.vn/) — бесплатный прокси нового типа для ПК, Android и iPhone: трафик идёт через обычный HTTPS. Сервер `fern76.kalbas.com.vn`, секрет `9fc8d7d1aeee614bd5fa3b760da44dd3`.
 - [tproxy-server](https://github.com/telegramdesktop/tproxy-server) — официальный сервер WEB-прокси от команды Telegram Desktop, чтобы поднять свой.
 - [Бесплатный MTProto-прокси](https://github.com/Chumbayoumba/free-telegram-proxy-russia-2026) — для телефонов, где WEB-прокси пока нет.
 
