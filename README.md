@@ -133,6 +133,7 @@
 | СБП / Перевод на карту | Самый простой способ |
 | USDT (TRC20) | Криптоплатежи без комиссий |
 | @wallet в Telegram | Встроенный кошелёк |
+| [@imbawallet_bot (IMBA Wallet)](https://t.me/imbawallet_bot) | Telegram Mini App: USDT (TRC-20/TON), TON, BTC, виртуальные Visa/Mastercard (Apple Pay/Google Pay, 3-D Secure), eSIM 150+ стран и ~20 000 подарочных карт |
 
 ---
 
