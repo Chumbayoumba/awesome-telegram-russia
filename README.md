@@ -182,6 +182,7 @@
 |----------|------|----------|
 | [telegram-bot-template](https://github.com/donbarbos/telegram-bot-template) | Python, Aiogram, Docker | Production-ready шаблон |
 | [AiogramBotTemplate](https://github.com/arturboyun/AiogramBotTemplate) | Python, Aiogram, FastAPI | С интеграцией FastAPI |
+| [monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota) | Python, Aiogram 3 | Монетизация бота: обязательная подписка и показы рекламы, тесты |
 
 ### Mini Apps
 | Название | Стек | Описание |
